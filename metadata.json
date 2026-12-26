@@ -1,0 +1,6 @@
+{
+  "name": "TrustResolve X",
+  "description": "AI-powered multi-agent dispute investigation and evidence intelligence platform for promotional offer claims.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
