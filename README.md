@@ -1,4 +1,3 @@
-
 # TrustResolve-X
 ### AI-Powered Multi-Agent Dispute Investigation & Evidence Intelligence System
 
@@ -12,13 +11,13 @@ Application: https://trustresolve-x-h52k6h4q7q-el.a.run.app
 
 Development Reference: https://ai.studio/apps/fdd18d01-1fe7-4205-bf72-8ba0d123cbdc
 
-##  Problem
+## Problem
 
 Promotional offer disputes can involve missing invoices, conflicting transaction records, duplicate claims, and incomplete evidence. Manual investigation can be time-consuming and inconsistent.
 
 TrustResolve-X aims to make this process more structured, explainable, and evidence-driven.
 
-##  Multi-Agent Architecture
+## Multi-Agent Architecture
 
 The platform coordinates seven specialized agents:
 
@@ -57,32 +56,43 @@ The platform coordinates seven specialized agents:
 | Data | Synthetic JSON datasets |
 | Deployment | Google Cloud Run |
 
-##  Validation
+## Validation
 
-The production frontend build completed successfully.
+The production frontend build completed successfully using Vite.
 
-Manual investigation scenarios have included supported claims, duplicate-invoice detection, and household fairness checks.
+### Manual Test Scenario Results
 
-These are prototype-level checks, not an independently validated production test suite.
+| Test Scenario | Observed Outcome | Result |
+|---|---|---|
+| Valid Claim — Maya Patel | Claim supported after evidence verification | PASS |
+| Reused Invoice — Daniel Kim | Duplicate invoice detected and claim rejected | PASS |
+| Honest Household Sharing — Rohan Patel | Unique evidence accepted without a false fraud flag | PASS |
 
-##  Repository Structure
+### Validation Notes
+
+- These scenarios were manually tested using synthetic data.
+- The production frontend build completed successfully.
+- These checks demonstrate prototype behavior and are not an independently validated production test suite.
+- Some prototype limitations remain, including simulated external integrations and inconsistencies in certain agent logs.
+
+## Repository Structure
 
 - `src/` — Frontend application
 - `server/` — Backend and agent logic
 - `data/` — Synthetic investigation data
 
-##  Limitations
+## Limitations
 
 This competition prototype uses synthetic data. Banking, payment processor, and merchant ERP integrations are simulated rather than connected to live external systems.
 
 Investigation outcomes are decision-support results and should not replace qualified human review.
 
-##  Security
+## Security
 
 Do not commit API keys, credentials, or real customer financial information.
 
-##  Project
+## Project
 
 Project: TrustResolve-X  
-Competition:GDG Peshawar BuildSprint 2026  
-Category:AI Agents for Trust and Support
+Competition: GDG Peshawar BuildSprint 2026  
+Category: AI Agents for Trust and Support
