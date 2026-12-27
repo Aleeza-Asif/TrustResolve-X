@@ -7,7 +7,7 @@ Built for GDG Peshawar BuildSprint 2026 — Category 3: AI Agents for Trust and 
 
 ## Live Demo
 
-Application: https://trustresolve-x-h52k6h4q7q-el.a.run.app
+Application: https://trustresolve-x-26542977428.asia-south1.run.app
 
 Development Reference: https://ai.studio/apps/fdd18d01-1fe7-4205-bf72-8ba0d123cbdc
 
