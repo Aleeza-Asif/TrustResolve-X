@@ -1,64 +1,88 @@
-# TrustResolve X
 
+# TrustResolve-X
 ### AI-Powered Multi-Agent Dispute Investigation & Evidence Intelligence System
 
-TrustResolve X investigates promotional offer disputes using multiple evidence sources. It combines specialized AI agents with deterministic verification to identify inconsistencies, suspicious patterns, and evidence-based outcomes.
+TrustResolve-X is an AI-powered dispute investigation platform designed to analyze promotional offer claims, validate supporting evidence, identify inconsistencies, and generate transparent investigation outcomes.
 
-## Problem Statement
+Built for GDG Peshawar BuildSprint 2026 — Category 3: AI Agents for Trust and Support.
 
-Promotional offer disputes often involve incomplete records, conflicting transaction information, missing merchant invoices, and repeated claims. Manual investigation can be slow and inconsistent.
+## Live Demo
 
-TrustResolve X addresses these challenges through coordinated investigation, evidence validation, and transparent human review.
+**Application: https://trustresolve-x-h52k6h4q7q-el.a.run.app
+
+**Development Reference: https://ai.studio/apps/fdd18d01-1fe7-4205-bf72-8ba0d123cbdc
+
+## 🎯 Problem
+
+Promotional offer disputes can involve missing invoices, conflicting transaction records, duplicate claims, and incomplete evidence. Manual investigation can be time-consuming and inconsistent.
+
+TrustResolve-X aims to make this process more structured, explainable, and evidence-driven.
+
+## 🤖 Multi-Agent Architecture
+
+The platform coordinates seven specialized agents:
+
+1. Complaint Analysis Agent
+2. Evidence Collection Agent
+3. Offer Verification Agent
+4. Contradiction Detection Agent
+5. Fraud Pattern Detection Agent
+6. Decision Intelligence Agent
+7. Human Review Agent
 
 ## Key Features
 
-- Multi-Agent Investigation
-- Evidence Intelligence
-- Fraud Pattern Detection
-- Shared-Household Fairness Guardrails
-- Human Review
-- Explainable Decisions
-- Adaptive Investigation
+- Multi-agent dispute investigation
+- Evidence validation and analysis
+- Duplicate and suspicious-pattern detection
+- Contradiction identification
+- Explainable investigation outcomes
+- Human review workflow
+- Household fairness guardrails
 
 ## Investigation Outcomes
 
-1. Claim Supported
-2. Claim Rejected
-3. Human Review Required
+- Claim Supported
+- Claim Rejected
+- Human Review Required
 
 ## Technology Stack
 
-- Frontend: React and TypeScript
-- Backend: Node.js and Express
-- AI Reasoning: Gemini
-- Verification: JavaScript rules
-- Data: Synthetic JSON datasets
-- Deployment Target: Google Cloud Run
+| Component | Technology |
+|---|---|
+| Frontend | React, TypeScript |
+| Backend | Node.js, Express |
+| AI | Google Gemini |
+| Verification | JavaScript rules |
+| Data | Synthetic JSON datasets |
+| Deployment | Google Cloud Run |
 
-## Testing
+##  Validation
 
-The application includes a 34-case synthetic test suite covering valid and invalid claims, missing evidence, conflicting records, reused invoices, repeated claims, household fairness, and human review.
+The production frontend build completed successfully.
 
-The application reports 34/34 passing tests. These results should be independently verified before production use.
+Manual investigation scenarios have included supported claims, duplicate-invoice detection, and household fairness checks.
 
-## Demo
+These are prototype-level checks, not an independently validated production test suite.
 
-[Open TrustResolve X in Google AI Studio](https://ai.studio/apps/fdd18d01-1fe7-4205-bf72-8ba0d123cbdc)
-
-## Repository Structure
+##  Repository Structure
 
 - `src/` — Frontend application
-- `server/` — Backend agents and data handling
+- `server/` — Backend and agent logic
 - `data/` — Synthetic investigation data
 
-## Important Limitations
+##  Limitations
 
-This competition prototype uses synthetic datasets. External banking, payment processor, and merchant ERP integrations are simulated, not live integrations.
+This competition prototype uses synthetic data. Banking, payment processor, and merchant ERP integrations are simulated rather than connected to live external systems.
 
-## Privacy and Security
+Investigation outcomes are decision-support results and should not replace qualified human review.
 
-Never commit API keys, credentials, or real customer financial information.
+##  Security
 
-## Project Purpose
+Do not commit API keys, credentials, or real customer financial information.
 
-Built for GDG Peshawar BuildSprint 2026, Category 3: AI Agents for Trust and Support.
+##  Project
+
+Project: TrustResolve-X  
+Competition:GDG Peshawar BuildSprint 2026  
+Category:AI Agents for Trust and Support
